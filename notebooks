@@ -1,0 +1,9 @@
+Ce dossier contient les notebooks utilisés pour réaliser les différentes étapes du projet Web Mining. 
+Les notebooks seront organisés dans l'ordre chronologique des étapes : 
+
+- 1. Exploration des données
+- 2. Baseline 
+- 3. Scraping 
+- 4. Text mining 
+- 5. Link Analysis 
+- 6. Construction et évaluation du modèle enrichi.
