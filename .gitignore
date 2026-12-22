@@ -232,6 +232,4 @@ data_brute/
 data/*.jsonl
 data/graphe*/
 data/texte*/*
-!data/texte/texte_bert_ft.csv
-!data/texte/comparaison_bert_gele.csv
 _archive/
