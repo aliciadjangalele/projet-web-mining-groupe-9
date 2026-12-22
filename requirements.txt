@@ -1,0 +1,25 @@
+# Python 3.12
+
+# Données et modèles
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.10.0
+matplotlib==3.11.2
+
+# Collecte
+requests==2.34.2
+beautifulsoup4==4.15.0
+
+# Texte
+nltk==3.10.4
+gensim==4.4.0
+sentence-transformers==6.3.0
+transformers==5.27.1
+torch==2.16.0
+
+# Graphe
+networkx==3.7
+
+# Notebooks
+jupyter==1.1.1

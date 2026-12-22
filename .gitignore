@@ -227,3 +227,11 @@ data_brute/
 .venv/
 
 .ipynb_checkpoints/
+
+# Gros fichiers, recréés par les scripts
+data/*.jsonl
+data/graphe*/
+data/texte*/*
+!data/texte/texte_bert_ft.csv
+!data/texte/comparaison_bert_gele.csv
+_archive/
