@@ -5,7 +5,7 @@ DÉFAUT CORRIGÉ : le premier filtre demandait « football » et l'année de nai
   - des pages qui ne parlent pas du joueur passaient (« 2000 in association football ») ;
   - les pages qui disent « soccer » (États-Unis, Australie, Canada) étaient rejetées.
 
-On ne reprend que les joueurs suspects (verdict de analyse/verifier_jointure.py autre que « sure »).
+On ne reprend que les joueurs suspects (verdict de scraping/verifier_jointure.py autre que « sure »).
 NOUVELLE RÈGLE, dans l'ordre :
   1. « football » ou « soccer » + un mot du nom dans le titre + date de naissance COMPLÈTE au début de la page ;
   2. sinon « football » ou « soccer » + TOUS les mots du nom dans le titre + année de naissance
@@ -29,7 +29,6 @@ from pathlib import Path
 
 import pandas as pd
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "analyse"))
 import scraper_wikipedia_T as scraper                                          # noqa: E402
 from verifier_jointure import date_trouvee, nom_trouve, simplifier             # noqa: E402
 

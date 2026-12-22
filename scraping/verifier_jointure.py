@@ -14,7 +14,7 @@ graphe, on a vu que 8 pages étaient attribuées à deux joueurs. Ici, on vérif
 
 Sortie : data/controle_automatique.csv, lu ensuite par scraping/corriger_jointure.py.
 
-    python analyse/verifier_jointure.py
+    python scraping/verifier_jointure.py
 """
 import collections
 import difflib

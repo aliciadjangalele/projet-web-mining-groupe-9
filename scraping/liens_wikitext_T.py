@@ -192,7 +192,7 @@ def etape_redirections(api, chemin_liens, sortie, min_occ):
 
     « Manchester United » renvoie automatiquement vers « Manchester United F.C. ». Sans cette étape, deux joueurs
     du même club sembleraient liés à deux clubs différents.
-    Écrit un tableau « de, vers », utilisé ensuite par analyse/graphe_liens.py.
+    Écrit un tableau « de, vers », utilisé ensuite par link_analysis/graphe_liens.py.
     """
     # Une page liée par un seul joueur ne relie personne : on ne vérifie que celles liées par min_occ joueurs ou plus
     compte = Counter()
