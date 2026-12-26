@@ -15,7 +15,7 @@ la médiane, et l'indicatrice « a_une_page » les signale. Le jeu « + a_une_pa
 ce qu'apporte la seule EXISTENCE d'une page, sans son contenu.
 
     python analyse/modele_enrichi.py
-    python analyse/modele_enrichi.py --test ridge_cv "+ sbert + graphe"
+    python analyse/modele_enrichi.py --test ridge_cv "+ bert_ft + vues + graphe"
 """
 import argparse
 import time
@@ -91,6 +91,9 @@ def jeux_de_variables(X, blocs):
         jeux["+ vues"] = temoin.join(blocs["vues"])
         if "bert_ft" in blocs:
             jeux["+ bert_ft + vues"] = temoin.join(blocs["bert_ft"]).join(blocs["vues"])
+            # Modèle final : texte (BERT) + attention du public (vues) + mesures du graphe, demandées par les consignes
+            if "graphe" in blocs:
+                jeux["+ bert_ft + vues + graphe"] = jeux["+ bert_ft + vues"].join(blocs["graphe"])
     return jeux
 
 
